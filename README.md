@@ -1,75 +1,130 @@
+
+cat > README.md <<'EOF'
 <div align="center">
 
-# Hi 👋, I'm Foziya Damtew
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:172554,100:2563EB&height=180&section=header&text=FOZIYA%20DAMTEW&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=62&animation=fadeIn" />
 
-### A passionate Full stack developer and Software Enginner
+<h2>Building Ideas Into Real-World Solutions</h2>
 
-</div>
-
-## 👋 About Me
-
-- 🖥️ Full‑Stack Developer & Software‑Engineering student  
-- ✨ Passionate about building clean,  scalable web apps — front‑end to back-end 
-- 💡 I love solving problems and turning ideas into real‑world tools  
-- 📚 Always learning: improving skills and exploring new technologies  
-- 🚀 Dedicated to growth, quality code, and continuous improvement  
-
-
-
-
-## 📞 Contact & Links
-
-<div align="left">
-
-- 📫 How to reach me **foziyadamtew00@gmail.com**
-
-</div>
-
-
-## 🌐 Connect with Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fozia31)&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/https://www.linkedin.com/in/foziya-damtew-4ab859338/)&nbsp;&nbsp;&nbsp;[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/https://codeforces.com/profile/_fozia31)&nbsp;&nbsp;&nbsp;[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/https://leetcode.com/u/_fozia31/)
-
-</div>
-
-
-## 🛠️ Skills & Technologies
-
-
-### 💻 Programming Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;&nbsp;&nbsp;![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;&nbsp;&nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;&nbsp;&nbsp;![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)&nbsp;&nbsp;&nbsp;![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-
-
-### 💻 Frontend Development
-
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;&nbsp;&nbsp;![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)&nbsp;&nbsp;&nbsp;![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;&nbsp;&nbsp;![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### 💻 Backend Development
-
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)&nbsp;&nbsp;&nbsp;![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)&nbsp;&nbsp;&nbsp;![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-
-### 💻 Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=Fozia31&theme=dark)
-
-<p align="center">
-  <a href="https://github.com/lucthienphong1120/github-trophies">
-    <img src="https://github-trophies.vercel.app/?username=Fozia31&theme=dark&no-bg=true" alt="GitHub Trophies" />
-  </a>
+<p>
+Software Engineer passionate about building scalable systems,
+meaningful digital experiences, and solving real-world problems.
 </p>
 
+<p>
+<a href="https://github.com/Fozia31">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/foziya-damtew-4ab859338/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:foziyadamtew00@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/_fozia31/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+</p>
 
+</div>
+
+---
+
+## 👩‍💻 WHO I AM
+
+<div align="center">
+<h3>Engineering Ideas Into Practical Software Solutions</h3>
+</div>
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+- 💻 Full-Stack Developer and Software Engineer.
+- 🚀 Passionate about designing and building scalable applications.
+- ⚙️ Experienced in backend development, APIs, and database design.
+- 🎨 Interested in creating intuitive and engaging user experiences.
+- 🤖 Exploring AI integration and intelligent software solutions.
+- 🌱 Always learning, building, and improving.
+
+</td>
+<td width="35%" valign="center">
+
+<h3>Areas of Interest</h3>
+
+- Full-Stack Development
+- Backend Engineering
+- System Design
+- AI Integration
+- Problem Solving
+- Software Architecture
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ TECHNOLOGIES & TOOLS
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<h3>💻 PROGRAMMING LANGUAGES</h3>
+<img src="https://skillicons.dev/icons?i=js,ts,python,go,java,cpp&theme=dark" height="55"/>
+</td>
+<td align="center" width="50%">
+<h3>🎨 FRONTEND DEVELOPMENT</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" height="55"/>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+<h3>⚙️ BACKEND DEVELOPMENT</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi&theme=dark" height="55"/>
+</td>
+<td align="center" width="50%">
+<h3>🗄️ DATABASES & CLOUD</h3>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,docker&theme=dark" height="55"/>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<h3>🔧 DEVELOPMENT TOOLS</h3>
+<img src="https://skillicons.dev/icons?i=git,github,figma,postman,vscode&theme=dark" height="55"/>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img height="150em" src="https://github-readme-stats.vercel.app/api?username=Fozia31&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fozia31&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Fozia31&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🏆 GITHUB TROPHIES
+
+<div align="center">
+
+<img width="85%" src="https://trophy.ryglcloud.net/?username=Fozia31&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&column=4" />
 
 </div>
 
@@ -77,4 +132,19 @@
 
 <div align="center">
 
+<h2>💡 LET'S BUILD SOMETHING MEANINGFUL</h2>
 
+<p><i>Turning ideas into code, and code into impact.</i></p>
+
+<p>
+<a href="https://github.com/Fozia31">GitHub</a>
+&nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/foziya-damtew-4ab859338/">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="mailto:foziyadamtew00@gmail.com">Get in touch</a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:101828&height=100&section=footer"/>
+
+</div>
+EOF
