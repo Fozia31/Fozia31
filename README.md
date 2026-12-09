@@ -1,5 +1,4 @@
 
-cat > README.md <<'EOF'
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:172554,100:2563EB&height=180&section=header&text=FOZIYA%20DAMTEW&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=62&animation=fadeIn" />
