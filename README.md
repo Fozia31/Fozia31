@@ -119,16 +119,6 @@ meaningful digital experiences, and solving real-world problems.
 
 ---
 
-## 🏆 GITHUB TROPHIES
-
-<div align="center">
-
-<img width="85%" src="https://trophy.ryglcloud.net/?username=Fozia31&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&column=4" />
-
-</div>
-
----
-
 <div align="center">
 
 <h2>💡 LET'S BUILD SOMETHING MEANINGFUL</h2>
