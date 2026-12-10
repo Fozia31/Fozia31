@@ -136,4 +136,3 @@ meaningful digital experiences, and solving real-world problems.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:101828&height=100&section=footer"/>
 
 </div>
-EOF
